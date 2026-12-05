@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "蓝忘机": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "孕期月数": {
+          "default": 0,
+          "type": "number"
+        },
+        "距上次温养": {
+          "default": 0,
+          "type": "number"
+        },
+        "心防": {
+          "default": 80,
+          "type": "number"
+        }
+      }
+    }
+  }
+}

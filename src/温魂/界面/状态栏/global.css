@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* 暗色宣纸：夜里没点灯的雾隐庄正堂，纸面泛着旧黄 */
+  --c-surface: #1b1814;
+  --c-surface-raised: #25211b;
+  --c-border: #4a4235;
+  /* 宣纸上的墨字与褪色题注 */
+  --c-text: #ddd3bf;
+  --c-text-muted: #8b8170;
+  /* 朱砂：印泥、灵胎、逾期时渗出的血色 */
+  --c-accent: #b8322a;
+  --c-accent-soft: rgba(184, 50, 42, 0.35);
+  --c-danger: #e2483b;
+  /* 鬼魂低语：雾里泛青的冷白 */
+  --c-ghost: #a9bab2;
+  /* 字体 */
+  --font-paper: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+}
